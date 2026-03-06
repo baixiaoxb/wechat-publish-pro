@@ -1,0 +1,18 @@
+{
+  "name": "wechat-publish-pro",
+  "version": "1.0.0",
+  "description": "微信公众号自动化发布工具",
+  "author": "OpenClaw Team",
+  "license": "MIT",
+  "scripts": {
+    "publish": "python3 scripts/wechat_publish_article.py",
+    "upload": "python3 scripts/wechat_upload_image.py",
+    "test": "python3 scripts/test_publish_article.py",
+    "manual-test": "bash scripts/wechat_manual_test.sh"
+  },
+  "dependencies": {
+    "Pillow": "*",
+    "requests": "*"
+  },
+  "keywords": ["wechat", "mp", "official-account", "publish", "automation"]
+}
